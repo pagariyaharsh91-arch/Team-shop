@@ -1,2 +1,9 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+MONGO_URI=mongodb://127.0.0.1:27017/Shop
+JWT_SECRET=pagariya_secret_123
+PORT=5000
+
+
+
+
